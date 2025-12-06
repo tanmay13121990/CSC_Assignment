@@ -1,0 +1,87 @@
+﻿@page "/"
+@inject CSC_assgnment.Services.NoteService NoteService
+
+
+<h3>Notes</h3>
+
+<div class="mb-3">
+    <EditForm Model="@newNote" OnValidSubmit="@CreateNote">
+        <DataAnnotationsValidator />
+        <ValidationSummary />
+
+        <div class="form-group">
+            <InputText class="form-control" @bind-Value ="newNote.Title" placeholder="Title" />
+        </div>
+        <div class="form-group mt-2">
+            <InputTextArea class="form-control" @bind-Value ="newNote.Body" placeholder="Write your note..." rows="4" />
+        </div>
+        <button class="btn btn-primary mt-2" type="submit">Add Note</button>
+    </EditForm>
+</div>
+
+@if (notes is null)
+{
+    <p><em>Loading...</em></p>
+}
+else if (!notes.Any())
+{
+    <p>No notes yet.</p>
+}
+else
+{
+    <div>
+        @foreach (var note in notes)
+        {
+            <div class="card mb-2">
+                <div class="card-body">
+                    <EditNote Note="note" OnSave="HandleSave" OnDelete="HandleDelete" />
+                </div>
+                <div class="card-footer text-muted small">
+                    Created: @note.CreatedAt.ToLocalTime().ToString("g")
+                    @if (note.UpdatedAt.HasValue)
+                    {
+                        <span class="ms-2">Updated: @note.UpdatedAt.Value.ToLocalTime().ToString("g")</span>
+                    }
+                </div>
+            </div>
+        }
+    </div>
+}
+
+@code {
+    private List<CSC_Domain.Models.Note>
+    ? notes;
+    private CSC_Domain.Models.Note newNote = new() { Title = "", Body = "" };
+
+    protected override async Task OnInitializedAsync()
+    {
+    await LoadNotesAsync();
+    }
+
+    private async Task LoadNotesAsync()
+    {
+    var all = await NoteService.GetAllAsync();
+    notes = all.ToList();
+    }
+
+    private async Task CreateNote()
+    {
+    newNote.CreatedAt = System.DateTime.UtcNow;
+    var created = await NoteService.AddAsync(newNote);
+    newNote = new(); // reset
+    await LoadNotesAsync();
+    }
+
+    private async Task HandleSave(NotesApp.Core.Models.Note n)
+    {
+    n.UpdatedAt = System.DateTime.UtcNow;
+    await NoteService.UpdateAsync(n);
+    await LoadNotesAsync();
+    }
+
+    private async Task HandleDelete(int id)
+    {
+    await NoteService.DeleteAsync(id);
+    await LoadNotesAsync();
+    }
+    }

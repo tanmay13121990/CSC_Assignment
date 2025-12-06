@@ -1,0 +1,11 @@
+C:\Users\Tanmay_Agrawal\source\repos\CSC_assgnment\Domain\bin\Debug\net8.0\CSC_Domain.deps.json
+C:\Users\Tanmay_Agrawal\source\repos\CSC_assgnment\Domain\bin\Debug\net8.0\CSC_Domain.dll
+C:\Users\Tanmay_Agrawal\source\repos\CSC_assgnment\Domain\bin\Debug\net8.0\CSC_Domain.pdb
+C:\Users\Tanmay_Agrawal\source\repos\CSC_assgnment\Domain\obj\Debug\net8.0\CSC_Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tanmay_Agrawal\source\repos\CSC_assgnment\Domain\obj\Debug\net8.0\CSC_Domain.AssemblyInfoInputs.cache
+C:\Users\Tanmay_Agrawal\source\repos\CSC_assgnment\Domain\obj\Debug\net8.0\CSC_Domain.AssemblyInfo.cs
+C:\Users\Tanmay_Agrawal\source\repos\CSC_assgnment\Domain\obj\Debug\net8.0\CSC_Domain.csproj.CoreCompileInputs.cache
+C:\Users\Tanmay_Agrawal\source\repos\CSC_assgnment\Domain\obj\Debug\net8.0\CSC_Domain.dll
+C:\Users\Tanmay_Agrawal\source\repos\CSC_assgnment\Domain\obj\Debug\net8.0\refint\CSC_Domain.dll
+C:\Users\Tanmay_Agrawal\source\repos\CSC_assgnment\Domain\obj\Debug\net8.0\CSC_Domain.pdb
+C:\Users\Tanmay_Agrawal\source\repos\CSC_assgnment\Domain\obj\Debug\net8.0\ref\CSC_Domain.dll

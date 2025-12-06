@@ -1,0 +1,17 @@
+C:\Users\Tanmay_Agrawal\source\repos\CSC_assgnment\CSC_Infrastructure\obj\Debug\net8.0\CSC_Infrastructure.csproj.AssemblyReference.cache
+C:\Users\Tanmay_Agrawal\source\repos\CSC_assgnment\CSC_Infrastructure\obj\Debug\net8.0\CSC_Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tanmay_Agrawal\source\repos\CSC_assgnment\CSC_Infrastructure\obj\Debug\net8.0\CSC_Infrastructure.AssemblyInfoInputs.cache
+C:\Users\Tanmay_Agrawal\source\repos\CSC_assgnment\CSC_Infrastructure\obj\Debug\net8.0\CSC_Infrastructure.AssemblyInfo.cs
+C:\Users\Tanmay_Agrawal\source\repos\CSC_assgnment\CSC_Infrastructure\obj\Debug\net8.0\CSC_Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\Tanmay_Agrawal\source\repos\CSC_assgnment\CSC_Infrastructure\bin\Debug\net8.0\CSC_Infrastructure.deps.json
+C:\Users\Tanmay_Agrawal\source\repos\CSC_assgnment\CSC_Infrastructure\bin\Debug\net8.0\CSC_Infrastructure.runtimeconfig.json
+C:\Users\Tanmay_Agrawal\source\repos\CSC_assgnment\CSC_Infrastructure\bin\Debug\net8.0\CSC_Infrastructure.dll
+C:\Users\Tanmay_Agrawal\source\repos\CSC_assgnment\CSC_Infrastructure\bin\Debug\net8.0\CSC_Infrastructure.pdb
+C:\Users\Tanmay_Agrawal\source\repos\CSC_assgnment\CSC_Infrastructure\bin\Debug\net8.0\CSC_Domain.dll
+C:\Users\Tanmay_Agrawal\source\repos\CSC_assgnment\CSC_Infrastructure\bin\Debug\net8.0\CSC_Domain.pdb
+C:\Users\Tanmay_Agrawal\source\repos\CSC_assgnment\CSC_Infrastructure\obj\Debug\net8.0\CSC_Infr.9B535135.Up2Date
+C:\Users\Tanmay_Agrawal\source\repos\CSC_assgnment\CSC_Infrastructure\obj\Debug\net8.0\CSC_Infrastructure.dll
+C:\Users\Tanmay_Agrawal\source\repos\CSC_assgnment\CSC_Infrastructure\obj\Debug\net8.0\refint\CSC_Infrastructure.dll
+C:\Users\Tanmay_Agrawal\source\repos\CSC_assgnment\CSC_Infrastructure\obj\Debug\net8.0\CSC_Infrastructure.pdb
+C:\Users\Tanmay_Agrawal\source\repos\CSC_assgnment\CSC_Infrastructure\obj\Debug\net8.0\CSC_Infrastructure.genruntimeconfig.cache
+C:\Users\Tanmay_Agrawal\source\repos\CSC_assgnment\CSC_Infrastructure\obj\Debug\net8.0\ref\CSC_Infrastructure.dll
